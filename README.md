@@ -12,10 +12,10 @@ A Python client-server messaging system developed . The application implements a
 
 # Structure
 
-common/      Shared config loader & JSON protocol encoder/decoder
+common/        Shared config loader & JSON protocol encoder/decoder
 
-server/      Socket listener, SQLite wrapper, auth & file handlers
+server/        Socket listener, SQLite wrapper, auth & file handlers
 
-client/      CLI interface & background receiver thread
+client/        CLI interface & background receiver thread
 
-uploads/     Received files storage
+uploads/       Received files storage
