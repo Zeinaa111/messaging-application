@@ -1,4 +1,4 @@
-# messaging-application
+# Messaging-application
 
 Client server message protocol for Python has been developed. The program operates on JSON over TCP protocol with new line messages, including secure authentication, text messaging, base64 file transfer, and contacts management in both directions. All data is kept in SQLite database. It was coded exclusively with Python built-in libraries.
 
