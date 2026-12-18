@@ -3,7 +3,7 @@
 Client server message protocol for Python has been developed. The program operates on JSON over TCP protocol with new line messages, including secure authentication, text messaging, base64 file transfer, and contacts management in both directions. All data is kept in SQLite database. It was coded exclusively with Python built-in libraries.
 
 # Features
-Safe registration and login (hashed passwords with salt)
+Safe registration and login 
 
 Instant text messaging with delivery online/offline
 
