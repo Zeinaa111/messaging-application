@@ -1,14 +1,19 @@
 # messaging-application
 
-A Python client-server messaging system developed . The application implements a custom JSON-over-TCP protocol with newline message framing, supporting secure authentication, real-time text communication, Base64-encoded file transfers, and bidirectional contact management. All data is stored in an SQLite database. Built entirely with the Python standard library.
+Client server message protocol for Python has been developed. The program operates on JSON over TCP protocol with new line messages, including secure authentication, text messaging, base64 file transfer, and contacts management in both directions. All data is kept in SQLite database. It was coded exclusively with Python built-in libraries.
 
 # Features
-- Secure registration & login (salted password hashing)
-- Real-time text messaging with online/offline delivery
-- File transfer with configurable size limits & path sanitisation
-- Contact request & acceptance workflow
-- Thread-safe server handling multiple concurrent clients
-- Structured logging & robust error handling
+Safe registration and login (hashed passwords with salt)
+
+Instant text messaging with delivery online/offline
+
+File transfer with specified size limits and sanitised paths
+
+Contacts request and acceptance mechanism
+
+Multi-threading server supporting multiple clients at once
+
+Logging and error handling
 
 # Structure
 
