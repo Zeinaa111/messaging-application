@@ -1,0 +1,18 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 5000,
+    "max_clients": 50
+  },
+  "database": {
+    "path": "server/messaging.db"
+  },
+  "files": {
+    "upload_dir": "server/uploads",
+    "max_file_size_mb": 10
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "server/server.log"
+  }
+}
