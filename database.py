@@ -136,10 +136,15 @@ class Database:
             conn = self._connect()
             try:
                 rows = conn.execute(
-                    "SELECT contact, status FROM contacts WHERE owner = ? ORDER BY contact",
-                    (owner,),
+                    """
+                    SELECT contact AS username, status FROM contacts WHERE owner = ?
+                    UNION
+                    SELECT owner AS username, status FROM contacts WHERE contact = ?
+                    ORDER BY username
+                    """,
+                    (owner, owner),
                 ).fetchall()
-                return [{"contact": row[0], "status": row[1]} for row in rows]
+                return [{"username": row[0], "status": row[1]} for row in rows]
             finally:
                 conn.close()
 
@@ -148,13 +153,19 @@ class Database:
             conn = self._connect()
             try:
                 cursor = conn.execute(
-                    "UPDATE contacts SET status = 'accepted' WHERE owner = ? AND contact = ?",
-                    (owner, contact),
+                    """
+                    UPDATE contacts
+                    SET status = 'accepted'
+                    WHERE (owner = ? AND contact = ?)
+                       OR (owner = ? AND contact = ?)
+                    """,
+                    (owner, contact, contact, owner),
                 )
                 conn.commit()
                 return cursor.rowcount > 0
             finally:
                 conn.close()
+
 
 
 
